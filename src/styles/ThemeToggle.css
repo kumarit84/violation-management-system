@@ -1,0 +1,19 @@
+.theme-toggle {
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dark-theme .theme-toggle {
+  border-color: #444;
+}
+
+.theme-toggle:hover {
+  background-color: rgba(0, 123, 255, 0.1);
+}

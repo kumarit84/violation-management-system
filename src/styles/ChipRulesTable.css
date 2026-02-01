@@ -1,0 +1,81 @@
+.rules-table-container {
+  overflow-x: auto;
+  background-color: var(--card-bg);
+  border-radius: var(--border-radius);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--box-shadow);
+}
+
+.rules-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--card-bg);
+}
+
+.rules-table th {
+  padding: 16px 20px;
+  text-align: left;
+  border-bottom: 2px solid var(--border-color);
+  background-color: var(--bg-secondary);
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.rules-table td {
+  padding: 16px 20px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-primary);
+  font-size: 14px;
+}
+
+.rules-table tbody tr {
+  transition: var(--transition);
+}
+
+.rules-table tbody tr:hover {
+  background-color: var(--hover-bg);
+}
+
+.rules-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.view-ticket-btn {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 13px;
+  transition: var(--transition);
+  min-width: 100px;
+}
+
+.view-ticket-btn:hover {
+  background-color: #0056b3;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 123, 255, 0.2);
+}
+
+/* Status indicators */
+.rules-table td:nth-child(3) { /* Violations count */
+  font-weight: 600;
+  color: var(--danger-color);
+}
+
+.rules-table td:nth-child(4) { /* Waved count */
+  font-weight: 600;
+  color: var(--warning-color);
+}
+
+.rules-table td:nth-child(5) { /* Fixed count */
+  font-weight: 600;
+  color: var(--success-color);
+}

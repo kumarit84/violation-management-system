@@ -1,0 +1,80 @@
+.violations-tab {
+  padding: 24px;
+}
+
+.tab-header {
+  margin-bottom: 20px;
+}
+
+.violations-table-container {
+  overflow-x: auto;
+}
+
+.violations-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.violations-table th,
+.violations-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.dark-theme .violations-table th,
+.dark-theme .violations-table td {
+  border-bottom-color: #444;
+}
+
+.coordinates {
+  font-family: monospace;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.status-open {
+  background-color: #dc3545;
+  color: white;
+}
+
+.status-fixed {
+  background-color: #28a745;
+  color: white;
+}
+
+.status-waved {
+  background-color: #ffc107;
+  color: #212529;
+}
+
+.status-in-progress {
+  background-color: #007bff;
+  color: white;
+}
+
+.violation-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.view-details-btn {
+  background-color: #6c757d;
+  color: white;
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+.add-to-group-btn {
+  background-color: #28a745;
+  color: white;
+  padding: 4px 8px;
+  font-size: 12px;
+}
